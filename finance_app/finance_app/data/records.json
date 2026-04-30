@@ -1,0 +1,34 @@
+{
+  "transactions": [
+    {
+      "id": "7fdf22c0-2ede-49e6-ab79-cf02bf5a3c05",
+      "date": "29-04-2026 07:10:35",
+      "amount": 100000000.0,
+      "category": "gaji",
+      "type": "income",
+      "description": "sugar daddy"
+    },
+    {
+      "id": "9cf08734-fe69-479d-a821-97ad87c53d48",
+      "date": "29-04-2026 07:11:24",
+      "amount": 20000000.0,
+      "category": "lainnya",
+      "type": "expense",
+      "description": "hp"
+    },
+    {
+      "id": "245fe174-c296-4ce8-8064-042d031a6da6",
+      "date": "29-04-2026 08:03:01",
+      "amount": 10000.0,
+      "category": "gaji",
+      "type": "income",
+      "description": "ya gitu"
+    }
+  ],
+  "savings_goals": [],
+  "reset_logs": [
+    {
+      "reset_at": "29-04-2026 07:09:55"
+    }
+  ]
+}
